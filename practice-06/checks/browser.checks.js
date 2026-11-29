@@ -70,7 +70,7 @@ async function waitFor(condition, message, timeout = 5000) {
 
 async function resetApi() {
   const response = await fetch(`${API_URL}/debug/reset`, { method: "POST" });
-  assert(response.ok, "Не удалось восстановить учебный API");
+  assert(response.ok, "Не удалось восстановить данные API");
 }
 
 async function openApp({ reset = true, apiUrl = API_URL } = {}) {

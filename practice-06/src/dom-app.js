@@ -81,7 +81,7 @@ export function createDomView(root = document) {
       nodes.retry.addEventListener("click", handlers.refresh);
       nodes.cancelEdit.addEventListener("click", handlers.cancelEdit);
       nodes.resetData.addEventListener("click", () => {
-        if (window.confirm("Восстановить исходные данные на учебном сервере?")) handlers.resetData();
+        if (window.confirm("Восстановить исходные данные?")) handlers.resetData();
       });
       nodes.list.addEventListener("click", (event) => {
         const button = event.target.closest("button[data-action]");

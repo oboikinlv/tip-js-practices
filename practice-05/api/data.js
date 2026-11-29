@@ -42,7 +42,7 @@ export const tasks = Object.freeze([
   }),
   Object.freeze({
     id: 16,
-    title: "Проверить учебный API",
+    title: "Проверить API",
     completed: true,
     priority: "high",
     categoryId: 2,

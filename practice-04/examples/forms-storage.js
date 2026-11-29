@@ -61,10 +61,10 @@ document.querySelector("#load-value").addEventListener("click", () => {
 
 document.querySelector("#write-broken").addEventListener("click", () => {
   localStorage.setItem(STORAGE_KEY, "{broken-json");
-  log("В учебный ключ записана строка с повреждённым JSON.");
+  log("В ключ записана строка с повреждённым JSON.");
 });
 
 document.querySelector("#remove-value").addEventListener("click", () => {
   localStorage.removeItem(STORAGE_KEY);
-  log("Учебный ключ удалён.", `getItem: ${localStorage.getItem(STORAGE_KEY)}`);
+  log("Ключ удалён.", `getItem: ${localStorage.getItem(STORAGE_KEY)}`);
 });

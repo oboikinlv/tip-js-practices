@@ -10,7 +10,7 @@ export const tasks = Object.freeze([
   Object.freeze({ id: 7, title: "Проверить методы массивов", completed: false, priority: "low", categoryId: 1 }),
   Object.freeze({ id: 10, title: "Оформить README", completed: true, priority: "medium", categoryId: 3 }),
   Object.freeze({ id: 13, title: "Разобрать Promise", completed: false, priority: "high", categoryId: 1 }),
-  Object.freeze({ id: 16, title: "Проверить учебный API", completed: true, priority: "high", categoryId: 2 }),
+  Object.freeze({ id: 16, title: "Проверить API", completed: true, priority: "high", categoryId: 2 }),
   Object.freeze({ id: 19, title: "Описать контракт запросов", completed: false, priority: "medium", categoryId: 3 }),
   Object.freeze({ id: 22, title: "Подготовить демонстрацию", completed: false, priority: "low", categoryId: 2 }),
   Object.freeze({ id: 25, title: "Исправить обработку ошибок", completed: true, priority: "high", categoryId: 2 }),
