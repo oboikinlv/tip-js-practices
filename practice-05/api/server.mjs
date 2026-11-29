@@ -299,7 +299,7 @@ export function createApiServer() {
     } catch (error) {
       console.error(error);
       if (!res.headersSent) {
-        sendError(res, 500, "INTERNAL_ERROR", "Внутренняя ошибка учебного API.", undefined, head);
+        sendError(res, 500, "INTERNAL_ERROR", "Внутренняя ошибка API.", undefined, head);
       } else {
         res.destroy();
       }

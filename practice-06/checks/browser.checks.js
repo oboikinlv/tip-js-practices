@@ -238,7 +238,7 @@ await check("Удаление подтверждается и сохраняет
   same((await fetch(`${API_URL}/tasks/7`)).status, 404);
 });
 
-await check("Сброс восстанавливает учебный набор", async () => {
+await check("Сброс восстанавливает исходный набор", async () => {
   const { doc, win } = await openApp();
   win.confirm = () => true;
   click(doc, '[data-task-id="7"] [data-action="delete"]');
